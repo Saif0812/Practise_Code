@@ -113,16 +113,32 @@ footer {
 }
 
 .delete-btn {
-  background: #a683e3;
+  background: none;
+  border: none;
+  color: #ff4d4d;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.delete-btn:hover {
+  color: #e60000;
+}
+
+.edit-btn {
+  background: none;
   border: none;
   color: white;
   padding: 4px 8px;
   border-radius: 4px;
   cursor: pointer;
-  font-size: 14px;
 }
 
-.delete-btn:hover {
-  background: #8a5fd0;
-  /* Slightly darker for feedback */
+.edit-btn:hover {
+  background: transparent;
+}
+
+.icon {
+  height: 25px;
 }
