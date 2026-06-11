@@ -99,10 +99,14 @@ function editItem(event) {
     }
 
     function eventCallKeydown(event) {
-        if (event.key === "Enter")
+        if (event.key === "Enter") {
             input.blur(); // triggers save()
-        if (event.key === "Escape")
+        }
+
+        if (event.key === "Escape") {
+            input.removeEventListener("blur", save); // <— prevent double replace
             cancel();
+        }
     }
 
     // Cancel logic (Escape key)
